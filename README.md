@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Maharashtra Tour & Travels
 
 A lightweight Next.js App Router starter for a Maharashtra taxi and tour business.
@@ -45,3 +46,6 @@ The website opens WhatsApp with a pre-filled enquiry. The customer must press **
 
 ## Scope
 No backend, database, login, fare calculation, payment gateway or admin panel is included in this starter.
+=======
+# tourse-travels
+>>>>>>> 711eea654debd74cd5bd3f5aada5aa7b494eb4c3
